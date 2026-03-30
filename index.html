@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ua">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web-projects</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            Про авторку
+            <div class="author-card">
+                <img src="photo_2023-09-01_12-37-50.jpg" alt="Моє фото">
+                <p>Авторка: Кухарчук Віталіна</p>
+                <p>Студентка Чернівецького національного університету, факультет математики та інформатики. Навчаюся на 2 курсі. Спеціальність: Математика.</p>
+            </div>
+        </div>
+        <nav>
+            <a href="#convert">Конвертер велечин</a>
+            <a href="#password">Пароль</a>
+            <a href="#text">Текст</a>
+            <a href="#count">Кількість символів</a>
+        </nav>
+    </header>
+    <main>
+        <section id="convert" class="task">
+            <h2>Конвертер велечин</h2>
+            <p><strong>Умова:</strong>Перевести велечини між кілометрами, метрами, сантиметрами та міліметрами.</p>
+            <p><strong>Інструкція:</strong>Введіть число та виберіть одиниці.</p>
+            <input type="number" id="value" placeholder="Введіть число">
+            <select id="fromUnit">
+                <option value="km">Кілометри</option>
+                <option value="m">Метри</option>
+                <option value="cm">Сантиметри</option>
+                <option value="mm">Міліметри</option>
+            </select>
+            <select id="toUnit">
+                <option value="km">Кілометри</option>
+                <option value="m">Метри</option>
+                <option value="cm">Сантиметри</option>
+                <option value="mm">Міліметри</option>
+            </select>
+            <button onclick="convert()">Конвертувати</button>
+            <p id="convertResult"></p>
+        </section>
+        <section id="password" class="task">
+            <h2>Пароль</h2>
+            <p><strong>Умова:</strong>Створити генератор паролів, який створює випадкові паролі заданої довжини.</p>
+            <p><strong>Інструкція:</strong>Введіть бажану довжину пароля та натисніть кнопку для генерації.</p>
+            <input type="number" id="passwordLength" placeholder="Довжина пароля">
+            <button onclick="generatePassword()">Генерувати пароль</button>
+            <p id="passwordResult"></p>
+        </section>
+        <section id="text" class="task">
+            <h2>Текст</h2>
+            <p><strong>Умова:</strong>Створити функцію, яка приймає текст та повертає його у зворотному порядку.</p>
+            <p><strong>Інструкція:</strong>Введіть текст та натисніть кнопку для отримання результату.</p>
+            <input type="text" id="textInput" placeholder="Введіть текст">
+            <button onclick="reverseText()">Зворотній порядок</button>
+            <p id="textResult"></p>
+        </section>
+        <section id="count" class="task">
+            <h2>Кількість символів</h2>
+            <p><strong>Умова:</strong>Створити функцію, яка рахує кількість символів у введеному тексті.</p>
+            <p><strong>Інструкція:</strong>Введіть текст та натисніть кнопку для отримання результату.</p>
+            <input type="text" id="countInput" placeholder="Введіть текст">
+            <button onclick="countCharacters()">Порахувати символи</button>
+            <p id="countResult"></p>
+        </section>
+    </main>
+    <script src="convert.js"></script>
+    <script src="password.js"></script>
+    <script src="text.js"></script>
+    <script src="count.js"></script>
+</body>
+</html>
